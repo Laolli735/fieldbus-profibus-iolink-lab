@@ -2,10 +2,10 @@
 
 Interaktiivinen teollisuuden kenttäväylien harjoitus- ja pakettianalyysiympäristö, joka mallintaa PROFIBUS DP (RS-485)- ja IO-Link (IEC 61131-9) -protokollien tavutason toiminnan, syklisen ja asyklisen tiedonsiirron, vikatilanteet sekä laboratoriosarjan kysymykset (Q1-Q16).
 
-## J�rjestelmäarkkitehtuuri
+## Järjestelmäarkkitehtuuri
 
 - PROFIBIU DP -simulaattori (protocols/profibus_dp.py):
-  - Master (osoite 2) keskustelee syklisesti kenttälaitteiden kanssa (Slave 4: ET200SP Remote I/O SIEM81AB�GSD, Slave 7: SINAMICS G120 SI0281E5.GSD).
+  - Master (osoite 2) keskustelee syklisesti kenttälaitteiden kanssa (Slave 4: ET200SP Remote I/O SIEM81AB�GSD, Slave 7: SINAMICS G120 SI0281E5.GSD).
   - Mallintaa aidot kehystyypit (SD1 0x10, SD2 0x68, ED 0x16), LE/LEr-pituusvarmistuksen, FCS-tarkistussumman, RS-485-päätevastusten puuttumisesta johtuvat heijastusvirheet sekà Slave_Diag-diagnöstiikkakehylkset (FC = 0x0A).
 - IO-Link Master & Smart Sensor -simulaattori (protocols/iolink.py):
   - Point-to-point-liitentä IO-Link Master Port 1:n ja optisen etäisyysanturin (COM, 230.4 kbps) välillä.
